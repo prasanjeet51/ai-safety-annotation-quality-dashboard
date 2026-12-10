@@ -122,6 +122,3 @@ Running `analysis.py` regenerates:
 - Agreement is measured on category labels; severity is analysed separately.
 - The pipeline demonstrates deduplication, de-identification checks, leakage checks, dataset versioning, provenance and metadata on synthetic records; production use would need source-system connectors, governance approval and monitoring.
 
-## Resume bullet
-
-Built an end-to-end synthetic annotation-data pipeline and quality dashboard using Python and SQL, covering extraction, normalization, deduplication, segmentation, versioned splits, leakage checks and agreement analysis across 600 samples and 9 categories.
