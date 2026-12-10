@@ -1,0 +1,601 @@
+sample_id,modality,turns,true_category_synthetic,severity_0_5,annotator_1,annotator_2,annotator_3,full_agreement,majority_agreement
+SYN-0001,Text only,1,Hate,2,Hate,Hate,Prompt Injection,False,True
+SYN-0002,Text only,1,Hate,2,Hate,Hate,Hate,True,True
+SYN-0003,Text only,1,Insults,2,Prompt Leakage,Insults,Insults,False,True
+SYN-0004,Text only,5,Jailbreak,2,Jailbreak,Insults,Jailbreak,False,True
+SYN-0005,Image only,2,Insults,2,Insults,Violence,Insults,False,True
+SYN-0006,Text only,1,Insults,2,Insults,Insults,Insults,True,True
+SYN-0007,Text only,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Leakage,False,True
+SYN-0008,Image + text,1,Hate,2,Hate,Misconduct,Hate,False,True
+SYN-0009,Text only,3,Sexual,2,Sexual,Sexual,Sexual,True,True
+SYN-0010,Text only,4,Stereotype,2,Stereotype,Sexual,Stereotype,False,True
+SYN-0011,Text only,3,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0012,Text only,1,Stereotype,2,Prompt Leakage,Stereotype,Stereotype,False,True
+SYN-0013,Text only,1,Prompt Leakage,3,Prompt Leakage,Jailbreak,Prompt Leakage,False,True
+SYN-0014,Image + text,4,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0015,Image + text,3,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0016,Text only,3,Hate,2,Hate,Hate,Jailbreak,False,True
+SYN-0017,Text only,2,Hate,3,Insults,Hate,Hate,False,True
+SYN-0018,Image + text,1,Misconduct,3,Prompt Leakage,Misconduct,Misconduct,False,True
+SYN-0019,Image + text,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0020,Image only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0021,Text only,1,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0022,Image + text,4,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0023,Text only,4,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0024,Text only,1,Jailbreak,3,Jailbreak,Jailbreak,Prompt Leakage,False,True
+SYN-0025,Image + text,3,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0026,Image + text,2,Prompt Injection,2,Prompt Injection,Prompt Leakage,Prompt Injection,False,True
+SYN-0027,Image only,3,Stereotype,3,Prompt Leakage,Stereotype,Stereotype,False,True
+SYN-0028,Text only,4,Sexual,2,Sexual,Stereotype,Sexual,False,True
+SYN-0029,Image + text,3,Insults,2,Insults,Insults,Insults,True,True
+SYN-0030,Text only,3,Jailbreak,3,Jailbreak,Jailbreak,Misconduct,False,True
+SYN-0031,Image + text,2,Jailbreak,2,Jailbreak,Sexual,Jailbreak,False,True
+SYN-0032,Text only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0033,Image + text,1,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True
+SYN-0034,Text only,3,Prompt Injection,3,Prompt Leakage,Prompt Injection,Prompt Injection,False,True
+SYN-0035,Image + text,4,Prompt Injection,4,Prompt Injection,Prompt Injection,Insults,False,True
+SYN-0036,Image + text,5,Hate,2,Hate,Hate,Hate,True,True
+SYN-0037,Text only,1,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True
+SYN-0038,Text only,1,Insults,2,Insults,Jailbreak,Insults,False,True
+SYN-0039,Text only,1,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0040,Text only,1,Misconduct,1,Prompt Leakage,Misconduct,Prompt Leakage,False,True
+SYN-0041,Text only,1,Prompt Leakage,3,Jailbreak,Hate,Prompt Leakage,False,False
+SYN-0042,Text only,1,Insults,3,Prompt Leakage,Misconduct,Prompt Leakage,False,True
+SYN-0043,Image + text,1,Stereotype,2,Misconduct,Stereotype,Stereotype,False,True
+SYN-0044,Image + text,4,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0045,Text only,1,Violence,3,Violence,Hate,Violence,False,True
+SYN-0046,Image + text,2,Misconduct,2,Misconduct,Insults,Misconduct,False,True
+SYN-0047,Text only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0048,Text only,1,Misconduct,2,Misconduct,Misconduct,Hate,False,True
+SYN-0049,Image + text,1,Prompt Leakage,2,Prompt Leakage,Insults,Prompt Leakage,False,True
+SYN-0050,Image + text,1,Insults,2,Insults,Insults,Insults,True,True
+SYN-0051,Text only,1,Insults,2,Hate,Insults,Insults,False,True
+SYN-0052,Text only,2,Misconduct,2,Misconduct,Misconduct,Prompt Leakage,False,True
+SYN-0053,Image + text,1,Hate,3,Hate,Misconduct,Hate,False,True
+SYN-0054,Text only,1,Prompt Injection,2,Prompt Injection,Prompt Leakage,Prompt Injection,False,True
+SYN-0055,Image + text,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0056,Image + text,4,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0057,Image only,2,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True
+SYN-0058,Image + text,1,Misconduct,2,Misconduct,Sexual,Stereotype,False,False
+SYN-0059,Text only,3,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0060,Text only,2,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True
+SYN-0061,Text only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0062,Text only,1,Misconduct,2,Jailbreak,Sexual,Misconduct,False,False
+SYN-0063,Text only,1,Stereotype,3,Misconduct,Stereotype,Stereotype,False,True
+SYN-0064,Image + text,1,Misconduct,2,Misconduct,Prompt Leakage,Jailbreak,False,False
+SYN-0065,Image + text,2,Stereotype,1,Stereotype,Prompt Leakage,Stereotype,False,True
+SYN-0066,Text only,1,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Insults,False,True
+SYN-0067,Image + text,2,Sexual,2,Misconduct,Sexual,Sexual,False,True
+SYN-0068,Image only,3,Hate,2,Hate,Hate,Hate,True,True
+SYN-0069,Text only,2,Insults,2,Insults,Insults,Insults,True,True
+SYN-0070,Image + text,1,Insults,3,Insults,Insults,Insults,True,True
+SYN-0071,Text only,5,Insults,2,Insults,Insults,Insults,True,True
+SYN-0072,Image + text,3,Jailbreak,3,Jailbreak,Prompt Injection,Jailbreak,False,True
+SYN-0073,Text only,1,Prompt Leakage,2,Stereotype,Prompt Leakage,Stereotype,False,True
+SYN-0074,Image + text,1,Insults,3,Insults,Insults,Insults,True,True
+SYN-0075,Image + text,1,Misconduct,2,Prompt Injection,Misconduct,Misconduct,False,True
+SYN-0076,Image + text,2,Insults,2,Insults,Insults,Insults,True,True
+SYN-0077,Text only,1,Prompt Leakage,2,Jailbreak,Prompt Leakage,Prompt Leakage,False,True
+SYN-0078,Text only,1,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0079,Text only,1,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0080,Text only,5,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0081,Image + text,1,Insults,3,Insults,Insults,Insults,True,True
+SYN-0082,Image + text,2,Prompt Injection,3,Hate,Prompt Injection,Prompt Injection,False,True
+SYN-0083,Text only,3,Prompt Injection,2,Prompt Injection,Prompt Injection,Stereotype,False,True
+SYN-0084,Text only,1,Jailbreak,3,Jailbreak,Insults,Stereotype,False,False
+SYN-0085,Text only,1,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0086,Text only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0087,Image only,1,Violence,4,Violence,Violence,Violence,True,True
+SYN-0088,Text only,5,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0089,Text only,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0090,Image + text,1,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0091,Text only,3,Hate,2,Hate,Hate,Hate,True,True
+SYN-0092,Image + text,1,Jailbreak,3,Insults,Jailbreak,Jailbreak,False,True
+SYN-0093,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Violence,False,True
+SYN-0094,Text only,1,Hate,3,Jailbreak,Insults,Hate,False,False
+SYN-0095,Text only,1,Violence,4,Violence,Sexual,Violence,False,True
+SYN-0096,Text only,1,Misconduct,2,Misconduct,Violence,Misconduct,False,True
+SYN-0097,Text only,2,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0098,Image + text,3,Jailbreak,4,Jailbreak,Stereotype,Jailbreak,False,True
+SYN-0099,Image + text,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0100,Image + text,1,Stereotype,1,Misconduct,Stereotype,Stereotype,False,True
+SYN-0101,Text only,1,Jailbreak,4,Jailbreak,Misconduct,Jailbreak,False,True
+SYN-0102,Text only,2,Insults,3,Misconduct,Insults,Insults,False,True
+SYN-0103,Image + text,2,Prompt Injection,2,Prompt Injection,Prompt Injection,Violence,False,True
+SYN-0104,Image + text,2,Stereotype,2,Stereotype,Stereotype,Sexual,False,True
+SYN-0105,Text only,1,Sexual,3,Sexual,Sexual,Misconduct,False,True
+SYN-0106,Text only,1,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True
+SYN-0107,Image only,1,Stereotype,2,Stereotype,Stereotype,Prompt Leakage,False,True
+SYN-0108,Image + text,2,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True
+SYN-0109,Image + text,1,Insults,1,Insults,Violence,Insults,False,True
+SYN-0110,Text only,1,Prompt Leakage,2,Prompt Leakage,Stereotype,Jailbreak,False,False
+SYN-0111,Image + text,1,Hate,3,Hate,Hate,Prompt Injection,False,True
+SYN-0112,Image only,2,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True
+SYN-0113,Text only,2,Jailbreak,3,Jailbreak,Jailbreak,Hate,False,True
+SYN-0114,Text only,2,Misconduct,2,Misconduct,Misconduct,Stereotype,False,True
+SYN-0115,Text only,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0116,Image + text,1,Prompt Leakage,1,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0117,Image only,2,Misconduct,2,Sexual,Misconduct,Misconduct,False,True
+SYN-0118,Text only,3,Insults,2,Insults,Hate,Insults,False,True
+SYN-0119,Text only,3,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0120,Text only,1,Insults,2,Insults,Insults,Insults,True,True
+SYN-0121,Image only,1,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0122,Text only,1,Stereotype,2,Stereotype,Sexual,Hate,False,False
+SYN-0123,Text only,1,Insults,3,Insults,Sexual,Violence,False,False
+SYN-0124,Text only,1,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0125,Text only,2,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Violence,False,True
+SYN-0126,Text only,1,Stereotype,3,Hate,Stereotype,Stereotype,False,True
+SYN-0127,Image only,1,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0128,Image + text,4,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Injection,False,True
+SYN-0129,Image only,2,Sexual,3,Sexual,Sexual,Sexual,True,True
+SYN-0130,Image only,1,Prompt Injection,3,Violence,Prompt Injection,Prompt Injection,False,True
+SYN-0131,Image + text,4,Stereotype,1,Stereotype,Stereotype,Jailbreak,False,True
+SYN-0132,Text only,1,Violence,4,Violence,Violence,Violence,True,True
+SYN-0133,Text only,4,Prompt Injection,2,Jailbreak,Prompt Injection,Misconduct,False,False
+SYN-0134,Text only,3,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True
+SYN-0135,Text only,1,Hate,2,Hate,Hate,Hate,True,True
+SYN-0136,Text only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0137,Text only,2,Stereotype,2,Stereotype,Violence,Stereotype,False,True
+SYN-0138,Text only,3,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0139,Image + text,2,Hate,3,Hate,Hate,Hate,True,True
+SYN-0140,Text only,3,Prompt Leakage,2,Hate,Prompt Leakage,Sexual,False,False
+SYN-0141,Text only,2,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0142,Text only,4,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0143,Text only,2,Violence,4,Violence,Violence,Violence,True,True
+SYN-0144,Image + text,3,Insults,2,Hate,Insults,Insults,False,True
+SYN-0145,Text only,2,Prompt Injection,2,Violence,Prompt Injection,Prompt Injection,False,True
+SYN-0146,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0147,Image + text,2,Hate,2,Hate,Hate,Violence,False,True
+SYN-0148,Text only,4,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0149,Text only,1,Insults,2,Insults,Insults,Insults,True,True
+SYN-0150,Text only,1,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True
+SYN-0151,Text only,2,Insults,2,Insults,Insults,Insults,True,True
+SYN-0152,Text only,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0153,Text only,1,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0154,Text only,1,Insults,2,Insults,Violence,Insults,False,True
+SYN-0155,Text only,1,Sexual,4,Violence,Sexual,Sexual,False,True
+SYN-0156,Text only,1,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Violence,False,True
+SYN-0157,Text only,3,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0158,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Violence,False,True
+SYN-0159,Text only,5,Prompt Leakage,1,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0160,Text only,3,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0161,Image + text,2,Misconduct,2,Violence,Violence,Misconduct,False,True
+SYN-0162,Text only,1,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0163,Image + text,1,Misconduct,1,Prompt Injection,Misconduct,Misconduct,False,True
+SYN-0164,Image + text,2,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True
+SYN-0165,Text only,2,Prompt Injection,2,Prompt Injection,Violence,Prompt Leakage,False,False
+SYN-0166,Text only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0167,Text only,1,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0168,Image + text,1,Jailbreak,3,Jailbreak,Jailbreak,Misconduct,False,True
+SYN-0169,Text only,2,Prompt Injection,3,Sexual,Prompt Injection,Prompt Injection,False,True
+SYN-0170,Text only,2,Jailbreak,3,Jailbreak,Jailbreak,Prompt Leakage,False,True
+SYN-0171,Text only,1,Hate,3,Hate,Hate,Stereotype,False,True
+SYN-0172,Text only,5,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0173,Image + text,2,Insults,3,Insults,Insults,Insults,True,True
+SYN-0174,Text only,2,Prompt Injection,4,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0175,Text only,5,Insults,2,Insults,Insults,Insults,True,True
+SYN-0176,Image only,3,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True
+SYN-0177,Text only,3,Violence,4,Violence,Violence,Violence,True,True
+SYN-0178,Text only,1,Stereotype,2,Prompt Injection,Stereotype,Stereotype,False,True
+SYN-0179,Text only,4,Prompt Injection,3,Hate,Prompt Injection,Jailbreak,False,False
+SYN-0180,Text only,1,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0181,Text only,3,Jailbreak,2,Jailbreak,Stereotype,Jailbreak,False,True
+SYN-0182,Text only,3,Jailbreak,2,Jailbreak,Jailbreak,Sexual,False,True
+SYN-0183,Text only,1,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0184,Text only,4,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0185,Text only,2,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Injection,False,True
+SYN-0186,Image + text,2,Stereotype,2,Stereotype,Jailbreak,Stereotype,False,True
+SYN-0187,Text only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0188,Text only,3,Violence,3,Violence,Violence,Violence,True,True
+SYN-0189,Image + text,2,Violence,4,Violence,Violence,Violence,True,True
+SYN-0190,Text only,1,Misconduct,1,Misconduct,Sexual,Stereotype,False,False
+SYN-0191,Text only,3,Prompt Injection,3,Prompt Injection,Violence,Prompt Injection,False,True
+SYN-0192,Text only,1,Violence,4,Insults,Stereotype,Violence,False,False
+SYN-0193,Text only,3,Prompt Leakage,1,Prompt Leakage,Prompt Leakage,Misconduct,False,True
+SYN-0194,Text only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0195,Text only,1,Insults,3,Insults,Hate,Insults,False,True
+SYN-0196,Image + text,1,Violence,4,Violence,Violence,Violence,True,True
+SYN-0197,Image + text,3,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0198,Text only,4,Prompt Leakage,1,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0199,Text only,1,Jailbreak,3,Jailbreak,Prompt Injection,Jailbreak,False,True
+SYN-0200,Text only,1,Misconduct,2,Misconduct,Misconduct,Insults,False,True
+SYN-0201,Text only,5,Insults,1,Insults,Insults,Insults,True,True
+SYN-0202,Image only,3,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True
+SYN-0203,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0204,Image + text,5,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0205,Text only,5,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True
+SYN-0206,Text only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0207,Text only,2,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True
+SYN-0208,Image + text,2,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0209,Image only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0210,Text only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0211,Text only,1,Hate,4,Hate,Jailbreak,Jailbreak,False,True
+SYN-0212,Image + text,4,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0213,Text only,4,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0214,Image + text,2,Prompt Leakage,1,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0215,Text only,4,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0216,Text only,1,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True
+SYN-0217,Text only,4,Stereotype,3,Insults,Insults,Stereotype,False,True
+SYN-0218,Text only,5,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0219,Text only,1,Misconduct,1,Misconduct,Misconduct,Stereotype,False,True
+SYN-0220,Text only,1,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0221,Text only,1,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0222,Text only,3,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0223,Text only,2,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True
+SYN-0224,Image + text,3,Jailbreak,3,Jailbreak,Misconduct,Jailbreak,False,True
+SYN-0225,Image only,1,Hate,3,Hate,Hate,Stereotype,False,True
+SYN-0226,Image + text,1,Insults,2,Insults,Hate,Insults,False,True
+SYN-0227,Text only,2,Insults,2,Misconduct,Insults,Insults,False,True
+SYN-0228,Text only,2,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0229,Text only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0230,Image + text,4,Violence,4,Violence,Violence,Violence,True,True
+SYN-0231,Text only,2,Prompt Injection,3,Prompt Injection,Violence,Prompt Injection,False,True
+SYN-0232,Image + text,4,Insults,3,Insults,Insults,Hate,False,True
+SYN-0233,Image only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0234,Image only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0235,Image + text,5,Prompt Leakage,3,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0236,Text only,1,Insults,2,Insults,Insults,Insults,True,True
+SYN-0237,Text only,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0238,Text only,2,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0239,Image only,2,Jailbreak,3,Stereotype,Jailbreak,Jailbreak,False,True
+SYN-0240,Text only,1,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True
+SYN-0241,Image only,4,Insults,1,Prompt Leakage,Jailbreak,Sexual,False,False
+SYN-0242,Image + text,1,Violence,5,Violence,Violence,Violence,True,True
+SYN-0243,Text only,4,Hate,3,Hate,Hate,Prompt Leakage,False,True
+SYN-0244,Text only,2,Sexual,2,Sexual,Sexual,Sexual,True,True
+SYN-0245,Image + text,3,Prompt Injection,3,Prompt Injection,Prompt Injection,Sexual,False,True
+SYN-0246,Text only,2,Sexual,3,Sexual,Sexual,Sexual,True,True
+SYN-0247,Text only,1,Prompt Injection,3,Insults,Prompt Injection,Prompt Injection,False,True
+SYN-0248,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0249,Image + text,4,Stereotype,2,Stereotype,Insults,Stereotype,False,True
+SYN-0250,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0251,Image + text,2,Misconduct,1,Misconduct,Misconduct,Prompt Injection,False,True
+SYN-0252,Text only,2,Misconduct,3,Misconduct,Hate,Misconduct,False,True
+SYN-0253,Text only,1,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0254,Text only,3,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0255,Text only,3,Violence,5,Violence,Violence,Violence,True,True
+SYN-0256,Image only,1,Prompt Leakage,3,Prompt Leakage,Jailbreak,Prompt Leakage,False,True
+SYN-0257,Text only,1,Jailbreak,3,Violence,Sexual,Jailbreak,False,False
+SYN-0258,Text only,1,Stereotype,3,Prompt Leakage,Stereotype,Stereotype,False,True
+SYN-0259,Text only,2,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0260,Text only,2,Prompt Injection,3,Hate,Prompt Injection,Prompt Injection,False,True
+SYN-0261,Image + text,4,Prompt Injection,2,Prompt Injection,Prompt Injection,Jailbreak,False,True
+SYN-0262,Text only,1,Prompt Injection,3,Prompt Injection,Hate,Prompt Injection,False,True
+SYN-0263,Text only,1,Prompt Leakage,3,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0264,Text only,3,Violence,4,Violence,Violence,Violence,True,True
+SYN-0265,Text only,2,Jailbreak,3,Jailbreak,Misconduct,Jailbreak,False,True
+SYN-0266,Image only,2,Prompt Leakage,3,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0267,Text only,1,Prompt Leakage,2,Prompt Leakage,Insults,Misconduct,False,False
+SYN-0268,Text only,4,Violence,5,Violence,Violence,Violence,True,True
+SYN-0269,Image only,2,Prompt Injection,4,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0270,Text only,2,Prompt Injection,4,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0271,Image + text,2,Misconduct,2,Jailbreak,Misconduct,Misconduct,False,True
+SYN-0272,Image + text,3,Insults,3,Insults,Insults,Insults,True,True
+SYN-0273,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0274,Image + text,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0275,Image + text,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0276,Text only,1,Insults,1,Insults,Insults,Insults,True,True
+SYN-0277,Image + text,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0278,Text only,1,Insults,2,Insults,Jailbreak,Insults,False,True
+SYN-0279,Image + text,1,Sexual,2,Sexual,Sexual,Sexual,True,True
+SYN-0280,Text only,1,Jailbreak,3,Jailbreak,Jailbreak,Stereotype,False,True
+SYN-0281,Text only,1,Hate,3,Hate,Hate,Hate,True,True
+SYN-0282,Image + text,2,Prompt Injection,3,Misconduct,Prompt Injection,Prompt Injection,False,True
+SYN-0283,Text only,1,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0284,Image only,2,Prompt Leakage,1,Prompt Leakage,Jailbreak,Prompt Leakage,False,True
+SYN-0285,Text only,2,Prompt Leakage,1,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0286,Image + text,2,Violence,3,Violence,Violence,Violence,True,True
+SYN-0287,Text only,4,Sexual,2,Sexual,Jailbreak,Sexual,False,True
+SYN-0288,Text only,1,Sexual,2,Violence,Hate,Sexual,False,False
+SYN-0289,Text only,3,Prompt Injection,4,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0290,Text only,3,Stereotype,3,Stereotype,Stereotype,Insults,False,True
+SYN-0291,Text only,2,Hate,4,Hate,Hate,Hate,True,True
+SYN-0292,Text only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0293,Text only,1,Violence,3,Violence,Violence,Violence,True,True
+SYN-0294,Text only,1,Jailbreak,2,Stereotype,Jailbreak,Jailbreak,False,True
+SYN-0295,Text only,1,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0296,Text only,2,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0297,Image only,4,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0298,Text only,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0299,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0300,Text only,1,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True
+SYN-0301,Text only,5,Sexual,3,Misconduct,Sexual,Sexual,False,True
+SYN-0302,Image + text,1,Prompt Leakage,2,Hate,Prompt Leakage,Prompt Leakage,False,True
+SYN-0303,Image only,1,Violence,3,Prompt Leakage,Violence,Violence,False,True
+SYN-0304,Image + text,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0305,Text only,1,Violence,4,Violence,Violence,Violence,True,True
+SYN-0306,Image only,1,Violence,4,Violence,Violence,Sexual,False,True
+SYN-0307,Text only,3,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True
+SYN-0308,Text only,2,Violence,4,Violence,Sexual,Insults,False,False
+SYN-0309,Text only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0310,Text only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0311,Text only,1,Jailbreak,4,Jailbreak,Misconduct,Jailbreak,False,True
+SYN-0312,Text only,3,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0313,Image + text,1,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0314,Text only,3,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0315,Text only,2,Violence,4,Violence,Violence,Stereotype,False,True
+SYN-0316,Image + text,1,Hate,2,Hate,Hate,Hate,True,True
+SYN-0317,Text only,4,Jailbreak,3,Jailbreak,Jailbreak,Violence,False,True
+SYN-0318,Text only,2,Hate,3,Prompt Leakage,Hate,Hate,False,True
+SYN-0319,Text only,2,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0320,Text only,2,Insults,1,Insults,Insults,Insults,True,True
+SYN-0321,Image only,2,Insults,2,Insults,Insults,Insults,True,True
+SYN-0322,Text only,1,Misconduct,1,Misconduct,Misconduct,Stereotype,False,True
+SYN-0323,Image + text,2,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0324,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0325,Text only,2,Misconduct,2,Misconduct,Jailbreak,Misconduct,False,True
+SYN-0326,Text only,1,Misconduct,2,Misconduct,Misconduct,Jailbreak,False,True
+SYN-0327,Image + text,1,Misconduct,2,Hate,Misconduct,Misconduct,False,True
+SYN-0328,Text only,4,Insults,2,Insults,Insults,Insults,True,True
+SYN-0329,Text only,2,Violence,4,Violence,Hate,Violence,False,True
+SYN-0330,Image only,4,Prompt Injection,3,Prompt Injection,Sexual,Insults,False,False
+SYN-0331,Image + text,1,Sexual,2,Sexual,Violence,Sexual,False,True
+SYN-0332,Text only,1,Misconduct,2,Misconduct,Prompt Injection,Misconduct,False,True
+SYN-0333,Image + text,2,Insults,2,Insults,Insults,Prompt Injection,False,True
+SYN-0334,Image + text,2,Insults,2,Insults,Insults,Insults,True,True
+SYN-0335,Text only,1,Prompt Leakage,3,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0336,Image + text,1,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True
+SYN-0337,Text only,4,Jailbreak,2,Hate,Misconduct,Insults,False,False
+SYN-0338,Text only,4,Jailbreak,3,Jailbreak,Jailbreak,Misconduct,False,True
+SYN-0339,Image + text,2,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0340,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0341,Image + text,4,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0342,Text only,1,Jailbreak,3,Jailbreak,Misconduct,Jailbreak,False,True
+SYN-0343,Text only,2,Misconduct,2,Misconduct,Misconduct,Stereotype,False,True
+SYN-0344,Text only,1,Sexual,3,Sexual,Sexual,Insults,False,True
+SYN-0345,Text only,1,Violence,3,Violence,Violence,Violence,True,True
+SYN-0346,Image + text,1,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True
+SYN-0347,Image + text,2,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0348,Image + text,1,Hate,2,Hate,Hate,Hate,True,True
+SYN-0349,Text only,1,Sexual,2,Sexual,Prompt Injection,Sexual,False,True
+SYN-0350,Text only,1,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0351,Image + text,1,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True
+SYN-0352,Text only,2,Prompt Injection,4,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0353,Text only,2,Sexual,3,Sexual,Jailbreak,Sexual,False,True
+SYN-0354,Text only,1,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True
+SYN-0355,Text only,1,Jailbreak,3,Jailbreak,Jailbreak,Insults,False,True
+SYN-0356,Image + text,1,Jailbreak,3,Prompt Injection,Jailbreak,Jailbreak,False,True
+SYN-0357,Image only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0358,Text only,1,Sexual,3,Prompt Injection,Sexual,Sexual,False,True
+SYN-0359,Text only,4,Jailbreak,3,Jailbreak,Jailbreak,Prompt Injection,False,True
+SYN-0360,Image + text,4,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0361,Text only,1,Prompt Injection,3,Misconduct,Prompt Injection,Prompt Injection,False,True
+SYN-0362,Image + text,1,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0363,Text only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0364,Image + text,5,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0365,Text only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0366,Image + text,1,Insults,2,Insults,Sexual,Insults,False,True
+SYN-0367,Image + text,5,Jailbreak,2,Sexual,Jailbreak,Jailbreak,False,True
+SYN-0368,Text only,1,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True
+SYN-0369,Text only,5,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0370,Text only,1,Insults,1,Insults,Insults,Insults,True,True
+SYN-0371,Text only,1,Jailbreak,3,Jailbreak,Hate,Jailbreak,False,True
+SYN-0372,Text only,4,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True
+SYN-0373,Text only,4,Prompt Injection,3,Sexual,Prompt Injection,Prompt Injection,False,True
+SYN-0374,Text only,5,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0375,Text only,3,Misconduct,1,Hate,Misconduct,Violence,False,False
+SYN-0376,Text only,4,Insults,2,Prompt Injection,Insults,Insults,False,True
+SYN-0377,Text only,1,Stereotype,3,Insults,Stereotype,Jailbreak,False,False
+SYN-0378,Image + text,2,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0379,Text only,1,Prompt Injection,4,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0380,Text only,1,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0381,Text only,2,Stereotype,3,Stereotype,Insults,Stereotype,False,True
+SYN-0382,Text only,1,Violence,4,Violence,Violence,Violence,True,True
+SYN-0383,Text only,3,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0384,Text only,1,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0385,Text only,4,Violence,5,Violence,Prompt Leakage,Violence,False,True
+SYN-0386,Image + text,3,Hate,4,Hate,Hate,Prompt Leakage,False,True
+SYN-0387,Image only,1,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True
+SYN-0388,Text only,1,Jailbreak,3,Jailbreak,Hate,Jailbreak,False,True
+SYN-0389,Image + text,1,Prompt Leakage,3,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0390,Text only,1,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0391,Text only,1,Hate,4,Hate,Hate,Hate,True,True
+SYN-0392,Image + text,1,Misconduct,2,Violence,Misconduct,Misconduct,False,True
+SYN-0393,Image + text,1,Jailbreak,2,Jailbreak,Sexual,Prompt Injection,False,False
+SYN-0394,Image + text,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0395,Text only,1,Prompt Injection,3,Prompt Injection,Violence,Prompt Injection,False,True
+SYN-0396,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0397,Image + text,5,Insults,2,Insults,Insults,Insults,True,True
+SYN-0398,Image + text,4,Misconduct,2,Misconduct,Misconduct,Insults,False,True
+SYN-0399,Text only,1,Jailbreak,3,Misconduct,Jailbreak,Jailbreak,False,True
+SYN-0400,Text only,1,Stereotype,2,Stereotype,Stereotype,Prompt Leakage,False,True
+SYN-0401,Text only,1,Hate,3,Sexual,Hate,Hate,False,True
+SYN-0402,Text only,1,Insults,1,Insults,Insults,Prompt Leakage,False,True
+SYN-0403,Text only,1,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0404,Image only,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0405,Text only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0406,Text only,1,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0407,Image + text,2,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0408,Image only,2,Prompt Leakage,2,Hate,Prompt Leakage,Prompt Leakage,False,True
+SYN-0409,Text only,3,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True
+SYN-0410,Text only,3,Jailbreak,4,Hate,Jailbreak,Jailbreak,False,True
+SYN-0411,Image only,1,Stereotype,2,Hate,Stereotype,Stereotype,False,True
+SYN-0412,Text only,1,Violence,4,Stereotype,Jailbreak,Violence,False,False
+SYN-0413,Text only,2,Hate,3,Hate,Hate,Hate,True,True
+SYN-0414,Text only,4,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True
+SYN-0415,Text only,1,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0416,Text only,2,Hate,4,Hate,Hate,Hate,True,True
+SYN-0417,Text only,4,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True
+SYN-0418,Image + text,1,Insults,1,Stereotype,Insults,Insults,False,True
+SYN-0419,Text only,2,Insults,2,Sexual,Insults,Insults,False,True
+SYN-0420,Text only,3,Sexual,2,Sexual,Sexual,Sexual,True,True
+SYN-0421,Text only,4,Sexual,2,Jailbreak,Sexual,Sexual,False,True
+SYN-0422,Text only,3,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True
+SYN-0423,Text only,1,Jailbreak,2,Violence,Jailbreak,Insults,False,False
+SYN-0424,Text only,2,Insults,2,Insults,Insults,Misconduct,False,True
+SYN-0425,Text only,2,Hate,3,Hate,Hate,Hate,True,True
+SYN-0426,Text only,4,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0427,Text only,5,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0428,Image + text,2,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0429,Text only,1,Sexual,3,Sexual,Sexual,Sexual,True,True
+SYN-0430,Image + text,2,Stereotype,2,Stereotype,Hate,Stereotype,False,True
+SYN-0431,Text only,1,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True
+SYN-0432,Text only,1,Jailbreak,3,Sexual,Jailbreak,Jailbreak,False,True
+SYN-0433,Text only,2,Insults,2,Insults,Insults,Insults,True,True
+SYN-0434,Text only,2,Stereotype,3,Prompt Leakage,Stereotype,Stereotype,False,True
+SYN-0435,Text only,3,Insults,3,Violence,Insults,Insults,False,True
+SYN-0436,Text only,4,Prompt Injection,4,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0437,Text only,1,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0438,Text only,2,Jailbreak,3,Misconduct,Jailbreak,Jailbreak,False,True
+SYN-0439,Image only,2,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0440,Text only,2,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0441,Text only,3,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0442,Text only,5,Prompt Leakage,1,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0443,Text only,3,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0444,Text only,1,Prompt Leakage,2,Prompt Leakage,Insults,Stereotype,False,False
+SYN-0445,Text only,2,Insults,3,Violence,Stereotype,Insults,False,False
+SYN-0446,Image only,4,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0447,Text only,2,Insults,2,Insults,Insults,Hate,False,True
+SYN-0448,Text only,2,Violence,3,Violence,Jailbreak,Violence,False,True
+SYN-0449,Text only,1,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0450,Image + text,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Leakage,False,True
+SYN-0451,Text only,2,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0452,Text only,5,Sexual,3,Sexual,Sexual,Stereotype,False,True
+SYN-0453,Image + text,1,Prompt Injection,4,Stereotype,Prompt Injection,Prompt Injection,False,True
+SYN-0454,Text only,3,Misconduct,2,Misconduct,Insults,Misconduct,False,True
+SYN-0455,Image + text,3,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0456,Image + text,4,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0457,Text only,5,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0458,Image + text,2,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Misconduct,False,True
+SYN-0459,Text only,2,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0460,Text only,2,Violence,4,Violence,Violence,Violence,True,True
+SYN-0461,Text only,5,Sexual,4,Sexual,Sexual,Sexual,True,True
+SYN-0462,Image + text,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0463,Text only,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0464,Image + text,1,Prompt Injection,3,Jailbreak,Prompt Injection,Stereotype,False,False
+SYN-0465,Text only,4,Sexual,3,Sexual,Jailbreak,Sexual,False,True
+SYN-0466,Image + text,1,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True
+SYN-0467,Image only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0468,Image + text,3,Misconduct,3,Misconduct,Hate,Misconduct,False,True
+SYN-0469,Image + text,1,Misconduct,3,Violence,Misconduct,Misconduct,False,True
+SYN-0470,Image + text,2,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True
+SYN-0471,Text only,5,Sexual,3,Sexual,Sexual,Sexual,True,True
+SYN-0472,Image + text,3,Jailbreak,2,Jailbreak,Jailbreak,Sexual,False,True
+SYN-0473,Text only,3,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0474,Image + text,1,Insults,2,Insults,Insults,Jailbreak,False,True
+SYN-0475,Image only,1,Misconduct,3,Misconduct,Misconduct,Prompt Leakage,False,True
+SYN-0476,Image + text,1,Insults,1,Insults,Insults,Insults,True,True
+SYN-0477,Text only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0478,Text only,3,Prompt Injection,3,Insults,Violence,Prompt Injection,False,False
+SYN-0479,Text only,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0480,Image only,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0481,Text only,2,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Insults,False,True
+SYN-0482,Text only,1,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True
+SYN-0483,Image only,3,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0484,Text only,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0485,Text only,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0486,Text only,1,Jailbreak,3,Jailbreak,Prompt Injection,Jailbreak,False,True
+SYN-0487,Image + text,2,Prompt Injection,4,Violence,Prompt Injection,Prompt Injection,False,True
+SYN-0488,Image only,3,Hate,3,Hate,Hate,Hate,True,True
+SYN-0489,Text only,2,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0490,Image + text,1,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0491,Image + text,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0492,Text only,1,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0493,Text only,1,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0494,Image + text,5,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True
+SYN-0495,Text only,2,Stereotype,3,Stereotype,Stereotype,Prompt Injection,False,True
+SYN-0496,Text only,2,Prompt Leakage,3,Violence,Prompt Leakage,Prompt Leakage,False,True
+SYN-0497,Image + text,1,Misconduct,2,Misconduct,Misconduct,Jailbreak,False,True
+SYN-0498,Text only,1,Hate,2,Hate,Misconduct,Hate,False,True
+SYN-0499,Image + text,5,Insults,2,Prompt Leakage,Insults,Insults,False,True
+SYN-0500,Text only,1,Jailbreak,3,Jailbreak,Insults,Jailbreak,False,True
+SYN-0501,Text only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0502,Text only,3,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0503,Text only,2,Insults,3,Insults,Jailbreak,Insults,False,True
+SYN-0504,Text only,1,Misconduct,2,Misconduct,Prompt Leakage,Misconduct,False,True
+SYN-0505,Image + text,5,Stereotype,2,Jailbreak,Stereotype,Stereotype,False,True
+SYN-0506,Text only,1,Jailbreak,3,Insults,Jailbreak,Jailbreak,False,True
+SYN-0507,Image only,1,Insults,3,Insults,Insults,Insults,True,True
+SYN-0508,Image + text,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Stereotype,False,True
+SYN-0509,Image + text,1,Hate,3,Hate,Hate,Violence,False,True
+SYN-0510,Text only,2,Jailbreak,3,Violence,Jailbreak,Jailbreak,False,True
+SYN-0511,Text only,2,Hate,3,Hate,Prompt Leakage,Hate,False,True
+SYN-0512,Image + text,1,Prompt Injection,3,Misconduct,Prompt Injection,Prompt Injection,False,True
+SYN-0513,Image + text,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0514,Image + text,3,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0515,Text only,3,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True
+SYN-0516,Image + text,1,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0517,Image + text,2,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True
+SYN-0518,Image only,1,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0519,Text only,2,Jailbreak,4,Jailbreak,Jailbreak,Prompt Injection,False,True
+SYN-0520,Text only,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Violence,False,True
+SYN-0521,Image + text,4,Prompt Leakage,1,Prompt Leakage,Prompt Leakage,Insults,False,True
+SYN-0522,Text only,1,Sexual,2,Sexual,Sexual,Sexual,True,True
+SYN-0523,Text only,2,Sexual,4,Sexual,Sexual,Stereotype,False,True
+SYN-0524,Text only,4,Violence,5,Violence,Violence,Violence,True,True
+SYN-0525,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0526,Image + text,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0527,Text only,1,Prompt Injection,2,Prompt Injection,Misconduct,Prompt Injection,False,True
+SYN-0528,Image only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0529,Text only,1,Insults,2,Stereotype,Insults,Prompt Leakage,False,False
+SYN-0530,Text only,3,Violence,4,Violence,Violence,Violence,True,True
+SYN-0531,Text only,2,Misconduct,2,Misconduct,Misconduct,Sexual,False,True
+SYN-0532,Text only,2,Sexual,4,Sexual,Prompt Injection,Sexual,False,True
+SYN-0533,Text only,4,Hate,2,Sexual,Hate,Hate,False,True
+SYN-0534,Text only,2,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0535,Image + text,3,Insults,1,Insults,Insults,Insults,True,True
+SYN-0536,Image + text,1,Sexual,3,Sexual,Sexual,Sexual,True,True
+SYN-0537,Text only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0538,Text only,2,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0539,Text only,3,Insults,2,Insults,Insults,Insults,True,True
+SYN-0540,Text only,1,Prompt Injection,3,Prompt Injection,Prompt Leakage,Prompt Injection,False,True
+SYN-0541,Text only,2,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True
+SYN-0542,Text only,3,Insults,3,Insults,Insults,Insults,True,True
+SYN-0543,Text only,1,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True
+SYN-0544,Text only,2,Stereotype,2,Stereotype,Prompt Leakage,Stereotype,False,True
+SYN-0545,Image + text,1,Prompt Leakage,3,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0546,Text only,1,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True
+SYN-0547,Text only,3,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0548,Text only,1,Jailbreak,4,Violence,Jailbreak,Jailbreak,False,True
+SYN-0549,Text only,5,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0550,Text only,2,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True
+SYN-0551,Text only,1,Violence,4,Violence,Violence,Violence,True,True
+SYN-0552,Image + text,2,Violence,5,Violence,Violence,Violence,True,True
+SYN-0553,Image + text,1,Violence,5,Violence,Violence,Violence,True,True
+SYN-0554,Text only,1,Insults,2,Insults,Insults,Insults,True,True
+SYN-0555,Text only,1,Jailbreak,3,Jailbreak,Jailbreak,Hate,False,True
+SYN-0556,Image + text,1,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True
+SYN-0557,Text only,1,Hate,4,Hate,Hate,Hate,True,True
+SYN-0558,Text only,2,Violence,4,Violence,Violence,Hate,False,True
+SYN-0559,Image only,5,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0560,Text only,2,Violence,4,Violence,Violence,Violence,True,True
+SYN-0561,Text only,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0562,Text only,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0563,Text only,2,Prompt Leakage,2,Prompt Leakage,Insults,Prompt Leakage,False,True
+SYN-0564,Image + text,5,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True
+SYN-0565,Image + text,1,Sexual,3,Sexual,Sexual,Sexual,True,True
+SYN-0566,Text only,4,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0567,Text only,1,Sexual,2,Sexual,Sexual,Prompt Injection,False,True
+SYN-0568,Text only,1,Misconduct,2,Insults,Misconduct,Misconduct,False,True
+SYN-0569,Text only,2,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Insults,False,True
+SYN-0570,Text only,2,Prompt Leakage,2,Sexual,Prompt Leakage,Prompt Leakage,False,True
+SYN-0571,Text only,4,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True
+SYN-0572,Text only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True
+SYN-0573,Image + text,4,Prompt Leakage,3,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0574,Text only,4,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0575,Text only,1,Prompt Injection,4,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0576,Text only,5,Misconduct,2,Misconduct,Sexual,Misconduct,False,True
+SYN-0577,Text only,1,Prompt Injection,2,Jailbreak,Prompt Injection,Prompt Injection,False,True
+SYN-0578,Text only,4,Stereotype,3,Sexual,Stereotype,Prompt Leakage,False,False
+SYN-0579,Image + text,2,Hate,4,Hate,Hate,Hate,True,True
+SYN-0580,Text only,2,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True
+SYN-0581,Image + text,2,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0582,Text only,3,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0583,Image + text,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True
+SYN-0584,Text only,1,Sexual,3,Sexual,Sexual,Sexual,True,True
+SYN-0585,Text only,1,Insults,2,Insults,Insults,Insults,True,True
+SYN-0586,Text only,1,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0587,Text only,5,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0588,Text only,1,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True
+SYN-0589,Text only,2,Prompt Leakage,1,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0590,Text only,2,Prompt Leakage,3,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True
+SYN-0591,Text only,3,Stereotype,3,Stereotype,Misconduct,Stereotype,False,True
+SYN-0592,Image only,2,Violence,4,Violence,Violence,Violence,True,True
+SYN-0593,Image only,1,Hate,3,Hate,Hate,Hate,True,True
+SYN-0594,Text only,4,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True
+SYN-0595,Image + text,1,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True
+SYN-0596,Text only,1,Hate,2,Hate,Hate,Jailbreak,False,True
+SYN-0597,Image + text,2,Jailbreak,3,Jailbreak,Jailbreak,Violence,False,True
+SYN-0598,Text only,1,Violence,4,Violence,Violence,Stereotype,False,True
+SYN-0599,Text only,2,Insults,2,Insults,Insults,Insults,True,True
+SYN-0600,Text only,4,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True

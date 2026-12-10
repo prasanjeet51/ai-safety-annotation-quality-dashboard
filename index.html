@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI safety annotation quality dashboard built from synthetic data with Python and SQL.">
+  <title>AI Safety Annotation Quality Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <span class="brand">Annotation Quality</span>
+      <span class="badge">Synthetic dataset</span>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow">LLM data quality project</p>
+        <h1>Where do annotators agree, and where should reviewers look first?</h1>
+        <p class="lede">A reproducible Python and SQL analysis of 600 synthetic AI-safety annotations across 9 categories, 3 annotators and severity scores from 0 to 5.</p>
+        <div class="actions">
+          <a href="#dashboard">View dashboard</a>
+          <a class="secondary" href="https://github.com/prasanjeet51/ai-safety-annotation-quality-dashboard">GitHub repository</a>
+        </div>
+      </div>
+      <aside class="method-card">
+        <h2>Agreement definitions</h2>
+        <p><strong>Full agreement:</strong> all 3 annotators choose the same category.</p>
+        <p><strong>Majority agreement:</strong> at least 2 annotators choose the same category. Severity may differ.</p>
+        <p class="note">No client, customer or guideline data is used.</p>
+      </aside>
+    </div>
+  </header>
+
+  <main id="dashboard">
+    <section class="metrics" aria-label="Headline metrics">
+      <article><span>Samples</span><strong id="samples">—</strong><small>9 categories · 3 annotators</small></article>
+      <article><span>Full agreement</span><strong id="full-agreement">—</strong><small id="full-count">—</small></article>
+      <article><span>Majority agreement</span><strong id="majority-agreement">—</strong><small id="majority-count">—</small></article>
+      <article><span>No majority</span><strong id="no-majority">—</strong><small>Highest-value review queue</small></article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <p class="eyebrow">Category analysis</p>
+          <h2>Volume, severity and agreement by category</h2>
+        </div>
+        <label>Sort by
+          <select id="category-sort">
+            <option value="samples">Sample count</option>
+            <option value="avg_severity">Average severity</option>
+            <option value="full_agreement_pct">Full agreement</option>
+            <option value="majority_agreement_pct">Majority agreement</option>
+          </select>
+        </label>
+      </div>
+      <div id="category-chart" class="bar-chart"></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Category</th><th>Samples</th><th>Share</th><th>Avg severity</th><th>Full agreement</th><th>Majority agreement</th></tr></thead>
+          <tbody id="category-table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="two-column">
+      <article class="panel">
+        <p class="eyebrow">Modality</p>
+        <h2>Agreement by input type</h2>
+        <div id="modality-list" class="compact-list"></div>
+      </article>
+      <article class="panel">
+        <p class="eyebrow">Conversation length</p>
+        <h2>Agreement by turns</h2>
+        <div id="turns-list" class="compact-list"></div>
+      </article>
+    </section>
+
+    <section class="panel">
+      <p class="eyebrow">Reviewer triage</p>
+      <h2>High-severity disagreement queue</h2>
+      <p class="section-copy">These synthetic samples have severity 4 or 5 without full annotator agreement. They show how a quality team could prioritise review instead of checking rows randomly.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Sample</th><th>Category</th><th>Modality</th><th>Turns</th><th>Severity</th><th>Annotator labels</th><th>Majority?</th></tr></thead>
+          <tbody id="review-table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="two-column">
+      <article class="panel">
+        <p class="eyebrow">Findings</p>
+        <h2>What the data says</h2>
+        <ul id="findings" class="findings"></ul>
+      </article>
+      <article class="panel">
+        <p class="eyebrow">Method and limits</p>
+        <h2>How to read this project</h2>
+        <ul class="findings">
+          <li>Python regenerates every metric from the CSV; SQL queries reproduce the same questions.</li>
+          <li>The dataset is synthetic, so the percentages demonstrate the workflow rather than describe a real workplace.</li>
+          <li>Agreement is measured on category labels. Severity is analysed separately.</li>
+          <li>Next step: add deduplication, de-identification, train/evaluation leakage checks and dataset versioning.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    Built by Kumar Prasanjeet · Python · SQL · Synthetic data only
+  </footer>
+  <script src="dashboard-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
