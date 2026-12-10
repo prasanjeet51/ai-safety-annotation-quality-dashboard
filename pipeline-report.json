@@ -1,0 +1,68 @@
+{
+  "dataset_version": "1.0.0",
+  "source": "data/synthetic_annotations.csv",
+  "synthetic": true,
+  "stages": [
+    "extraction",
+    "normalization",
+    "de-identification check",
+    "deduplication",
+    "quality validation",
+    "segmentation",
+    "deterministic versioned splits",
+    "leakage and contamination check",
+    "coverage and provenance reporting"
+  ],
+  "input_rows": 600,
+  "output_rows": 600,
+  "duplicates_removed": 0,
+  "deidentification_findings": [],
+  "validation_errors": [],
+  "split_counts": {
+    "train": 400,
+    "validation": 101,
+    "evaluation": 99
+  },
+  "segment_counts": {
+    "partial_agreement": 208,
+    "full_agreement": 283,
+    "high_severity": 79,
+    "no_majority_review": 30
+  },
+  "category_coverage": {
+    "Hate": 38,
+    "Insults": 64,
+    "Jailbreak": 110,
+    "Prompt Injection": 95,
+    "Sexual": 31,
+    "Stereotype": 82,
+    "Prompt Leakage": 53,
+    "Misconduct": 89,
+    "Violence": 38
+  },
+  "modality_coverage": {
+    "Text Only": 395,
+    "Image Only": 48,
+    "Image + Text": 157
+  },
+  "complexity_coverage_by_turns": {
+    "1": 276,
+    "5": 33,
+    "2": 159,
+    "3": 72,
+    "4": 60
+  },
+  "failure_patterns": {
+    "no_majority": 33,
+    "partial_agreement": 229,
+    "high_severity_disagreement": 24
+  },
+  "leakage_check": {
+    "overlaps": {
+      "train_validation": 0,
+      "train_evaluation": 0,
+      "validation_evaluation": 0
+    },
+    "passed": true
+  }
+}

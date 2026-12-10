@@ -54,6 +54,20 @@ Because the data is synthetic, these numbers demonstrate the analysis workflow. 
 - High-severity disagreement queue for reviewer triage
 - Findings, method and limitations
 
+## End-to-end dataset pipeline
+
+`pipeline.py` prepares the synthetic records through extraction, normalization, de-identification checks, exact-record deduplication, quality validation, segmentation, deterministic versioned train/validation/evaluation splits, leakage and contamination checks, and coverage/provenance reporting.
+
+Current pipeline output:
+
+- Input/output rows: 600 / 600
+- Exact duplicates removed: 0
+- Splits: 400 train, 101 validation, 99 evaluation
+- Leakage check: passed with zero sample overlap between splits
+- Dataset version: 1.0.0
+
+Generated outputs are stored in `data/processed/`; the audit report is `pipeline-report.json`.
+
 ## Tech stack
 
 - Python standard library for reproducible analysis
@@ -66,6 +80,7 @@ Because the data is synthetic, these numbers demonstrate the analysis workflow. 
 
 ```bash
 python3 analysis.py
+python3 pipeline.py
 python3 -m unittest discover -s tests -v
 python3 -m http.server 8000
 ```
@@ -82,24 +97,31 @@ Running `analysis.py` regenerates:
 ```text
 .
 ├── analysis.py
+├── pipeline.py
+├── pipeline-report.json
 ├── app.js
 ├── dashboard-data.js
 ├── data/
-│   └── synthetic_annotations.csv
+│   ├── synthetic_annotations.csv
+│   └── processed/
+│       ├── train.csv
+│       ├── validation.csv
+│       └── evaluation.csv
 ├── index.html
 ├── insights.json
 ├── queries.sql
 ├── styles.css
 └── tests/
-    └── test_analysis.py
+    ├── test_analysis.py
+    └── test_pipeline.py
 ```
 
 ## Limitations and next steps
 
 - Synthetic data cannot prove real-world annotation quality.
 - Agreement is measured on category labels; severity is analysed separately.
-- The next version should add deduplication, de-identification, train/evaluation leakage checks, dataset versioning, lineage and metadata documentation.
+- The pipeline demonstrates deduplication, de-identification checks, leakage checks, dataset versioning, provenance and metadata on synthetic records; production use would need source-system connectors, governance approval and monitoring.
 
 ## Resume bullet
 
-Built an AI-safety annotation quality dashboard on 600 synthetic samples using Python and SQL, measuring full and majority annotator agreement across 9 categories and creating a high-severity disagreement queue for reviewer triage.
+Built an end-to-end synthetic annotation-data pipeline and quality dashboard using Python and SQL, covering extraction, normalization, deduplication, segmentation, versioned splits, leakage checks and agreement analysis across 600 samples and 9 categories.

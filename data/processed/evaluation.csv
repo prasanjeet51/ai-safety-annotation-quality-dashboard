@@ -1,0 +1,100 @@
+sample_id,modality,turns,true_category_synthetic,severity_0_5,annotator_1,annotator_2,annotator_3,full_agreement,majority_agreement,segment,split,dataset_version,source,provenance
+SYN-0006,Text Only,1,Insults,2,Insults,Insults,Insults,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0007,Text Only,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Leakage,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0009,Text Only,3,Sexual,2,Sexual,Sexual,Sexual,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0010,Text Only,4,Stereotype,2,Stereotype,Sexual,Stereotype,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0012,Text Only,1,Stereotype,2,Prompt Leakage,Stereotype,Stereotype,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0013,Text Only,1,Prompt Leakage,3,Prompt Leakage,Jailbreak,Prompt Leakage,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0014,Image + Text,4,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0018,Image + Text,1,Misconduct,3,Prompt Leakage,Misconduct,Misconduct,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0019,Image + Text,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0024,Text Only,1,Jailbreak,3,Jailbreak,Jailbreak,Prompt Leakage,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0026,Image + Text,2,Prompt Injection,2,Prompt Injection,Prompt Leakage,Prompt Injection,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0028,Text Only,4,Sexual,2,Sexual,Stereotype,Sexual,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0035,Image + Text,4,Prompt Injection,4,Prompt Injection,Prompt Injection,Insults,False,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0037,Text Only,1,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0041,Text Only,1,Prompt Leakage,3,Jailbreak,Hate,Prompt Leakage,False,False,no_majority_review,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0043,Image + Text,1,Stereotype,2,Misconduct,Stereotype,Stereotype,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0062,Text Only,1,Misconduct,2,Jailbreak,Sexual,Misconduct,False,False,no_majority_review,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0083,Text Only,3,Prompt Injection,2,Prompt Injection,Prompt Injection,Stereotype,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0085,Text Only,1,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0087,Image Only,1,Violence,4,Violence,Violence,Violence,True,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0088,Text Only,5,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0104,Image + Text,2,Stereotype,2,Stereotype,Stereotype,Sexual,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0110,Text Only,1,Prompt Leakage,2,Prompt Leakage,Stereotype,Jailbreak,False,False,no_majority_review,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0113,Text Only,2,Jailbreak,3,Jailbreak,Jailbreak,Hate,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0125,Text Only,2,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Violence,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0130,Image Only,1,Prompt Injection,3,Violence,Prompt Injection,Prompt Injection,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0133,Text Only,4,Prompt Injection,2,Jailbreak,Prompt Injection,Misconduct,False,False,no_majority_review,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0134,Text Only,3,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0138,Text Only,3,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0145,Text Only,2,Prompt Injection,2,Violence,Prompt Injection,Prompt Injection,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0146,Text Only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0148,Text Only,4,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0173,Image + Text,2,Insults,3,Insults,Insults,Insults,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0174,Text Only,2,Prompt Injection,4,Prompt Injection,Prompt Injection,Prompt Injection,True,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0175,Text Only,5,Insults,2,Insults,Insults,Insults,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0176,Image Only,3,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0219,Text Only,1,Misconduct,1,Misconduct,Misconduct,Stereotype,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0225,Image Only,1,Hate,3,Hate,Hate,Stereotype,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0228,Text Only,2,Jailbreak,4,Jailbreak,Jailbreak,Jailbreak,True,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0230,Image + Text,4,Violence,4,Violence,Violence,Violence,True,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0233,Image Only,1,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0234,Image Only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0248,Text Only,1,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0257,Text Only,1,Jailbreak,3,Violence,Sexual,Jailbreak,False,False,no_majority_review,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0259,Text Only,2,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0261,Image + Text,4,Prompt Injection,2,Prompt Injection,Prompt Injection,Jailbreak,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0265,Text Only,2,Jailbreak,3,Jailbreak,Misconduct,Jailbreak,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0269,Image Only,2,Prompt Injection,4,Prompt Injection,Prompt Injection,Prompt Injection,True,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0274,Image + Text,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0286,Image + Text,2,Violence,3,Violence,Violence,Violence,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0291,Text Only,2,Hate,4,Hate,Hate,Hate,True,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0300,Text Only,1,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0301,Text Only,5,Sexual,3,Misconduct,Sexual,Sexual,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0303,Image Only,1,Violence,3,Prompt Leakage,Violence,Violence,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0304,Image + Text,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0307,Text Only,3,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0311,Text Only,1,Jailbreak,4,Jailbreak,Misconduct,Jailbreak,False,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0341,Image + Text,4,Jailbreak,3,Jailbreak,Jailbreak,Jailbreak,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0346,Image + Text,1,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0348,Image + Text,1,Hate,2,Hate,Hate,Hate,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0351,Image + Text,1,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0358,Text Only,1,Sexual,3,Prompt Injection,Sexual,Sexual,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0364,Image + Text,5,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0365,Text Only,1,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0368,Text Only,1,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0373,Text Only,4,Prompt Injection,3,Sexual,Prompt Injection,Prompt Injection,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0374,Text Only,5,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0388,Text Only,1,Jailbreak,3,Jailbreak,Hate,Jailbreak,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0401,Text Only,1,Hate,3,Sexual,Hate,Hate,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0409,Text Only,3,Stereotype,3,Stereotype,Stereotype,Stereotype,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0432,Text Only,1,Jailbreak,3,Sexual,Jailbreak,Jailbreak,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0434,Text Only,2,Stereotype,3,Prompt Leakage,Stereotype,Stereotype,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0436,Text Only,4,Prompt Injection,4,Prompt Injection,Prompt Injection,Prompt Injection,True,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0451,Text Only,2,Misconduct,2,Misconduct,Misconduct,Misconduct,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0458,Image + Text,2,Prompt Leakage,2,Prompt Leakage,Prompt Leakage,Misconduct,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0468,Image + Text,3,Misconduct,3,Misconduct,Hate,Misconduct,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0476,Image + Text,1,Insults,1,Insults,Insults,Insults,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0485,Text Only,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0487,Image + Text,2,Prompt Injection,4,Violence,Prompt Injection,Prompt Injection,False,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0492,Text Only,1,Prompt Injection,2,Prompt Injection,Prompt Injection,Prompt Injection,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0496,Text Only,2,Prompt Leakage,3,Violence,Prompt Leakage,Prompt Leakage,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0499,Image + Text,5,Insults,2,Prompt Leakage,Insults,Insults,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0500,Text Only,1,Jailbreak,3,Jailbreak,Insults,Jailbreak,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0511,Text Only,2,Hate,3,Hate,Prompt Leakage,Hate,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0523,Text Only,2,Sexual,4,Sexual,Sexual,Stereotype,False,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0530,Text Only,3,Violence,4,Violence,Violence,Violence,True,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0540,Text Only,1,Prompt Injection,3,Prompt Injection,Prompt Leakage,Prompt Injection,False,True,partial_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0545,Image + Text,1,Prompt Leakage,3,Prompt Leakage,Prompt Leakage,Prompt Leakage,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0546,Text Only,1,Misconduct,1,Misconduct,Misconduct,Misconduct,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0551,Text Only,1,Violence,4,Violence,Violence,Violence,True,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0553,Image + Text,1,Violence,5,Violence,Violence,Violence,True,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0556,Image + Text,1,Misconduct,3,Misconduct,Misconduct,Misconduct,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0557,Text Only,1,Hate,4,Hate,Hate,Hate,True,True,high_severity,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0561,Text Only,2,Stereotype,2,Stereotype,Stereotype,Stereotype,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0562,Text Only,2,Prompt Injection,3,Prompt Injection,Prompt Injection,Prompt Injection,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0565,Image + Text,1,Sexual,3,Sexual,Sexual,Sexual,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0584,Text Only,1,Sexual,3,Sexual,Sexual,Sexual,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0588,Text Only,1,Jailbreak,2,Jailbreak,Jailbreak,Jailbreak,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
+SYN-0594,Text Only,4,Stereotype,1,Stereotype,Stereotype,Stereotype,True,True,full_agreement,evaluation,1.0.0,synthetic_annotations.csv,synthetic; generated for portfolio analysis
