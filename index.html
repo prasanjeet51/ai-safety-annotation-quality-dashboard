@@ -40,6 +40,19 @@
       <article><span>No majority</span><strong id="no-majority">—</strong><small>Highest-value review queue</small></article>
     </section>
 
+    <section class="panel" id="case-study">
+      <p class="eyebrow">Case study</p>
+      <h2>Problem, data and method</h2>
+      <div class="case-grid">
+        <article><h3>1 · Business problem</h3><p>Annotation teams need to know where reviewers should look first — not only whether annotators disagree, but which categories create review work and which high-severity cases cannot wait.</p></article>
+        <article><h3>2 · Dataset and source</h3><p>600 fully synthetic samples across 9 AI-safety categories, 3 annotator labels each, severity 0–5, text/image/image+text modalities and 1–5 conversation turns. No client or guideline data.</p></article>
+        <article><h3>3 · Tools</h3><p>Python for reproducible analysis and the dataset pipeline, SQL for the same business questions, and HTML/CSS/JavaScript for this static dashboard on GitHub Pages.</p></article>
+        <article><h3>4 · Cleaning and preparation</h3><p>Extraction, normalization, de-identification checks, exact-record deduplication (0 removed), quality validation and segmentation, then deterministic versioned splits: 400 train / 101 validation / 99 evaluation, leakage check passed.</p></article>
+        <article><h3>5 · Analysis</h3><p>KPIs first, then agreement by category, modality and conversation length, plus a high-severity disagreement queue. Python regenerates every metric from the CSV; SQL reproduces the same questions.</p></article>
+        <article><h3>6–8 · Insights, recommendations, proof</h3><p>Written insights and reviewer-triage recommendations sit beside the charts below. Output proof: this live dashboard, reproducible code and unit tests in the GitHub repository.</p></article>
+      </div>
+    </section>
+
     <section class="panel">
       <div class="panel-head">
         <div>
@@ -116,6 +129,16 @@
           <li>Production use would need source-system connectors, governance approval and monitoring.</li>
         </ul>
       </article>
+    </section>
+    <section class="panel" id="recommendations">
+      <p class="eyebrow">Insights and recommendations</p>
+      <h2>What I would do with these numbers</h2>
+      <div class="case-grid">
+        <article><h3>Insight 1 · Majority hides review load</h3><p>94.5% majority agreement sounds finished, but only 56.3% full agreement means roughly 4 in 10 samples still carry a dissenting label. <strong>Recommendation:</strong> report both figures together — majority for usable labels, full agreement for adjudication load.</p></article>
+        <article><h3>Insight 2 · Small queue, outsized risk</h3><p>Only 33 samples (5.5%) have no majority, so every one can be reviewed. <strong>Recommendation:</strong> triage in risk order — no-majority first, then severity 4–5 disagreements, then high-volume categories.</p></article>
+        <article><h3>Insight 3 · Volume ≠ urgency</h3><p>Jailbreak drives volume (110 samples); Violence drives urgency (average severity 4.00 / 5). Full agreement is weakest in Sexual (41.9%), Hate (47.4%) and Prompt Leakage (50.9%). <strong>Recommendation:</strong> clarify guideline examples for those categories and calibrate severity separately, anchored on Violence.</p></article>
+      </div>
+      <p class="section-copy">These are workflow recommendations from synthetic data — the order a quality team could apply them, not claimed real-world impact.</p>
     </section>
   </main>
 
